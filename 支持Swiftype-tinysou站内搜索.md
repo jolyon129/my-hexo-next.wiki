@@ -8,6 +8,9 @@
 
 >**发现一个很奇怪的BUG，写在最下面**
 
+edit:
+>已解决，在hexo issue下找到了，先执行`hexo clean`,[原文](https://github.com/hexojs/hexo/issues/568)
+
 
 #Swiftype/tinysou站内搜索
 相比百度站内搜索和Google站内搜索，Swiftye/tinysou在颜值上有巨大优势，但是在搜索准确度上比不上专业搜索引擎。
@@ -69,6 +72,10 @@ input.menu-search-input {
 放在这个样式的最前，整个样式都不会生成。很奇怪，想请教一下这是什么原因呢？我用的hexo3.0
 
 ##解决办法
+
+edit:
+>已解决，在hexo issue下找到了，先执行`hexo clean`,[原文](https://github.com/hexojs/hexo/issues/568)
+
 最笨的办法，手动将
 
 ```
